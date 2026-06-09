@@ -1,0 +1,7 @@
+Performing system checks...
+
+System check identified no issues (0 silenced).
+May 31, 2026 - 23:01:55
+Django version 3.2.16, using settings 'blogicum.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
